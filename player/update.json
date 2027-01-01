@@ -1,7 +1,7 @@
 {
   "versionCode": 7,
   "versionName": "1.6",
-  "apkUrl": "  "apkUrl": "https://github.com/gongyuxun/myweb/releases/download/v1.6/player-v1.6.apk",
+  "apkUrl": "apkUrl": "https://github.com/gongyuxun/myweb/releases/download/v1.6/player-v1.6.apk",
   "sha256": "713fe3258cc44f3440f8b19fc303c63a9327fbf2ee2d4c569e4415bc868ba726",
   "size": 77122402,
   "releaseNotes": "接入 GitHub Pages 更新接口，设置页可检查并安装新版本。",
